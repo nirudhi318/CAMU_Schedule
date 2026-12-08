@@ -213,7 +213,6 @@ Publish the website in the LocalHost.
     <!-- Footer -->
     <footer class="navbar-inverse text-center" style="padding:15px;">
         <p class="text-muted">
-            Designed by Rajarajeswari | B.Tech Artificial Intelligence and Machine Learning
         </p>
     </footer>
 
